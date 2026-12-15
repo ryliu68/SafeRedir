@@ -82,7 +82,7 @@ python safe_generate.py \
     --gen_nums 5 \
     --guidance_scale 7.5 \
     --replace_step 2 \
-    --alpha_scale 1.25 \
+    --alpha_scale 1.5 \
     --save_dir gen_imgs
 ```
 
